@@ -34,7 +34,7 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 <p>Some ads play only when you choose one for a reward. A full-screen ad can also appear after a finished floor or a Regrow. To show and measure ads and to prevent fraud, Google's ad software can collect and share:</p>
 <ul>
 <li>your IP address, from which a rough location can be estimated,</li>
-<li>the advertising ID and other device identifiers,</li>
+<li>the advertising ID, the app set ID (a number for the apps of one developer on your device) and, where it applies, other identifiers related to the accounts signed in on the device,</li>
 <li>how you use the game and the ads, for example that an ad was shown or tapped,</li>
 <li>diagnostic data, for example about crashes and speed.</li>
 </ul>
@@ -45,7 +45,7 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 <p>At its start the game can sign you in to Google Play Games. When you are signed in, your achievements, the steps towards them and the copy of your progress (see 2) are sent to Google Play Games. Who can see your achievements depends on the settings of your Play Games profile. Google's software also handles your player ID and profile, and collects analytics and diagnostic data. We do not use data from Google Play Games for advertising.</p>
 
 <h2>5. Purchases (Google Play)</h2>
-<p>Google Play handles the payment. We never see your card or bank data. The game asks Google Play on your device which items you own, so that it can give them to you, restore them on a new device and notice a refund. To check that a purchase is real, the game sends the item and the purchase token (a code that Google Play makes for each purchase) to our server when you buy, at the start of the game while you own an item, and when you restore. Our server asks Google and confirms the purchase. It does not store or log the token or the item. The server runs at Cloudflare, which handles your IP address to deliver the connection. For orders, Google shows us the order details that every seller on Google Play receives, such as the order number, the item, the price and the country.</p>
+<p>Google Play handles the payment. We never see your card or bank data. The game asks Google Play on your device which items you own, so that it can give them to you, restore them on a new device and notice a refund. To check that a purchase is real, the game sends the item and the purchase token (a code that Google Play makes for each purchase) to our server when you buy, at the start of the game while you own an item, when you restore, and, while a purchase is not confirmed yet, again after a short wait or when you come back to the game. Our server asks Google and confirms the purchase. It does not store or log the token or the item. The server runs at Cloudflare, which handles your IP address to deliver the connection. For orders, Google shows us the order details that every seller on Google Play receives, such as the order number, the item, the price and the country.</p>
 
 <h2>6. Analytics</h2>
 <p>The game has no analytics or crash reporting service of its own. Google's services named above collect such data as described there. If you install the game from Google Play, Google may give us summed technical statistics such as installs and crashes.</p>
